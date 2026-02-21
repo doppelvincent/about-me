@@ -1,0 +1,26 @@
+.AboutMe {
+    display: flex;
+    flex-direction: column;
+}
+
+.AboutMe-summary {
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    gap: 50px;
+    margin-top: 100px;
+    position: relative;
+    max-width: 900px;
+}
+
+.AboutMe-description {
+    flex-shrink: 0;
+}
+
+.AboutMe-profile-picture {
+    background: url("./images/prof-pic-2.jpeg") no-repeat center;
+    background-size: cover;
+    border-radius: 40px;
+    width: 750px;
+    height: 500px;
+}
